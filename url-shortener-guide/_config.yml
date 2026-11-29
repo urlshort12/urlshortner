@@ -1,8 +1,0 @@
-theme: jekyll-theme-cayman
-title: URL Shortener Guide
-description: Practical guides about short links, UTM tracking and link hygiene, by urlshort.tr
-plugins:
-  - jekyll-relative-links
-relative_links:
-  enabled: true
-  collections: false
